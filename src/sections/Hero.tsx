@@ -63,12 +63,15 @@ export default function Hero() {
               View Projects <ArrowRight size={17} />
             </a>
             <a className="button button-secondary" href="/resume.pdf" target="_blank" rel="noreferrer">
-              <Download size={16} /> Download Resume
+              <Download size={16} /> Download PDF Resume
             </a>
             <a className="button button-quiet" href="#contact">
               Contact Me <ArrowDown size={15} />
             </a>
           </motion.div>
+          <p className="resume-alternative">
+            Prefer Word? <a href="/resume.docx" download>Download the DOCX version</a>
+          </p>
 
           <div className="hero-socials flex items-center gap-3" aria-label="Social profiles">
             <span className="social-caption">Find me on</span>
